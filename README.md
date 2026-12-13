@@ -17,8 +17,6 @@ Research, made public:
   passed is allowed to teach.
 - [Cybersecurity](https://github.com/jakasii/Cybersecurity-): defensive
   research on checking security fixes by running them.
-- [JAKASII Ops](https://github.com/atlaysangma/jakasiiops): a headless,
-  self-onboarding operations agent for physical stores.
 
 ### Retail systems
 
