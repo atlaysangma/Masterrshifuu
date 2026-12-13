@@ -1,46 +1,34 @@
-## 👋 Masterrshifuu
+## Hi, I'm Atlay
 
-### 🧠 JAKASII
+Self-taught developer from Tura, in the Garo Hills of Meghalaya. I build AI
+research tools and the software that runs real shops.
 
-Adapter-based memory layer over external LLMs enabling persistent, context-aware AI.
+### JAKASII
 
-Flow:
-User → Firestore Memory Fetch → Context Composer → JAKASII Adapter → Gemini → Post-Process → Memory Summarization → Firestore Writeback
+[JAKASII](https://jakasii.com) is an independent AI research company from
+Tura. *Jakasi* means "left hand" in Garo: a tool, not a master. Our language
+work, A·we, starts with Garo, and we are working toward our own base model.
 
----
+Research, made public:
 
-### 🏗️ Systems
+- [Judgement](https://github.com/jakasii/Judgement-): telling good work from
+  bad without letting a model grade itself.
+- [The Loop](https://github.com/jakasii/loop): only work that provably ran and
+  passed is allowed to teach.
+- [Cybersecurity](https://github.com/jakasii/Cybersecurity-): defensive
+  research on checking security fixes by running them.
+- [JAKASII Ops](https://github.com/atlaysangma/jakasiiops): a headless,
+  self-onboarding operations agent for physical stores.
 
-Built in-store POS ecosystems with:
+### Retail systems
 
-* Native Android (Kotlin)
-* Native iOS (Swift)
-* Web (Next.js / React)
-* Backend on Linux servers
+I build and run complete point-of-sale systems for physical stores:
 
-Unified deployment across:
+- shop-counter POS
+- websites
+- native Android (Kotlin) and iOS (Swift) apps
+- Linux backend servers
 
-* Shop Counter POS
-* Website
-* Native Mobile Apps
+### Stack
 
----
-
-### 💻 Stack
-
-Kotlin • Swift • C# • Flutter • Next.js • React
-
----
-
-### ⚙️ Adapter Tech
-
-Firestore • Vector Memory Layer
-Prompt Orchestration
-Context Injection
-Session Memory Persistence
-LLM Post-Processing Pipeline
-Gemini Integration
-
----
-
-AI Commerce • Memory-Augmented Systems • Local-First Infra
+Kotlin · Swift · C# · Python · Flutter · Next.js · React · Firebase · Supabase
